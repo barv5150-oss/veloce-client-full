@@ -13,6 +13,7 @@ import net.minecraft.client.gui.widget.ButtonWidget;
 import net.minecraft.client.option.*;
 import net.minecraft.client.render.RenderTickCounter;
 import net.minecraft.client.util.InputUtil;
+import net.minecraft.particle.ParticlesMode;
 import net.minecraft.text.Text;
 import org.lwjgl.glfw.GLFW;
 import java.nio.file.*;
