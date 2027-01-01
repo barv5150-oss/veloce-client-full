@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.veloce.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "ClientWorldMixin",
+    "GameRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
