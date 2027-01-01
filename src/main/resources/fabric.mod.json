@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "veloceclient",
+  "version": "${version}",
+  "name": "Veloce Client Full",
+  "description": "Pulse-style Visuals, ClickGUI, Draggable HUD & Ultra FPS for 1.21.4",
+  "authors": ["Veloce"],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.veloce.client.VeloceClient"
+    ]
+  },
+  "mixins": [
+    "veloceclient.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
